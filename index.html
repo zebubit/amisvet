@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AmisVet | Clínica Veterinária 24 horas · Uberaba-MG</title>
+<meta name="description" content="AmisVet, clínica veterinária 24 horas em Uberaba-MG. Emergência, consultas, exames de imagem, internação e cirurgia. 2 unidades.">
+<meta name="theme-color" content="#15101f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AmisVet | Clínica Veterinária 24h">
+<meta property="og:description" content="Clínica veterinária 24 horas em Uberaba-MG. A gente nunca fecha pro seu pet.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#15101f; --bg-2:#1d162c; --panel:#241b36; --panel-2:#2c2142;
+  --purple:#8a63c9; --purple-2:#a884e0; --purple-d:#5e3f93;
+  --teal:#3fc6b6; --teal-2:#5fe0d0; --teal-d:#2f9c90; --teal-soft:rgba(63,198,182,.13);
+  --pink:#e0467a;
+  --txt:#efeaf6; --txt-2:#a99fbd; --line:rgba(168,132,224,.18);
+  --disp:'Baloo 2',system-ui,sans-serif; --sans:'Nunito',system-ui,sans-serif;
+  --r:16px; --maxw:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font-family:var(--sans);font-weight:400;color:var(--txt);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.eyebrow{font-family:var(--disp);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--teal-2);font-weight:600}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}.reveal.d4{transition-delay:.4s}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:16px 24px;transition:background .4s,padding .4s,border-color .4s;border-bottom:1px solid transparent}
+.nav::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(15,10,22,.7),rgba(15,10,22,0));transition:opacity .4s}
+.nav.scrolled::before{opacity:0}
+.nav.scrolled{background:rgba(21,16,31,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:10px 24px}
+.nav .brand{font-family:var(--disp);font-weight:800;font-size:1.3rem;color:#fff}
+.nav .brand b{color:var(--teal-2)}
+.nav .menu{display:flex;gap:26px;align-items:center}
+.nav .menu a:not(.cta){font-family:var(--disp);font-weight:600;font-size:.9rem;color:#efeaf6;transition:color .3s}
+.nav .menu a:not(.cta):hover{color:var(--teal-2)}
+.nav .cta{font-family:var(--disp);font-size:.86rem;color:#fff;font-weight:700;background:var(--pink);padding:11px 20px;border-radius:999px;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;box-shadow:0 6px 20px rgba(224,70,122,.4);transition:transform .3s,box-shadow .3s}
+.nav .cta:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(224,70,122,.55)}
+.nav .cta .dot{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+@media (max-width:880px){.nav .menu a:not(.cta){display:none}}
+@media (max-width:420px){.nav{padding:14px 16px}.nav .brand{font-size:1.15rem}}
+
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:
+  linear-gradient(100deg,rgba(21,16,31,.86) 0%,rgba(21,16,31,.5) 46%,rgba(21,16,31,.1) 72%),
+  linear-gradient(180deg,rgba(21,16,31,.2),rgba(21,16,31,.3) 60%,rgba(21,16,31,.85) 92%,var(--bg))}
+.hero .bg{position:absolute;inset:0;z-index:1}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:center 30%;opacity:.92}
+.hero .inner{position:relative;z-index:3;width:100%;max-width:var(--maxw);margin:0 auto;padding:120px 28px 80px}
+.hero .tag24{display:inline-flex;align-items:center;gap:8px;font-family:var(--disp);font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:var(--teal-d);padding:7px 15px;border-radius:999px;margin-bottom:20px}
+.hero .tag24 .dot{width:8px;height:8px;border-radius:50%;background:#5fe0d0;animation:pulse 1.4s infinite}
+.hero h1{font-family:var(--disp);font-weight:800;color:#fff;line-height:1.0;font-size:clamp(2.6rem,8vw,5.6rem)}
+.hero h1 b{color:var(--teal-2)}
+.hero .sub{margin-top:20px;max-width:440px;font-size:1.05rem;color:#efeaf6;font-weight:400}
+.hero .actions{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:15px 26px;border-radius:14px;font-family:var(--disp);font-size:.92rem;font-weight:700;transition:transform .3s,box-shadow .3s,background .3s}
+.btn-wa{background:#25D366;color:#08130b}
+.btn-wa:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(37,211,102,.34)}
+.btn-pink{background:var(--pink);color:#fff}
+.btn-pink:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(224,70,122,.45)}
+.btn-ghost{border:1px solid var(--line);color:#efeaf6}
+.btn-ghost:hover{border-color:var(--teal);background:var(--teal-soft)}
+.btn svg{width:19px;height:19px}
+.scroll-cue{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--txt-2);font-family:var(--disp);font-size:.66rem;letter-spacing:.24em;text-transform:uppercase}
+.scroll-cue span{width:2px;height:40px;border-radius:2px;background:linear-gradient(var(--teal),transparent);animation:cue 2s ease-in-out infinite}
+@keyframes cue{0%,100%{transform:scaleY(.4);opacity:.4;transform-origin:top}50%{transform:scaleY(1);opacity:1}}
+
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2)}
+.stats .grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats .item{padding:32px 16px;text-align:center;border-right:1px solid var(--line)}
+.stats .item:last-child{border-right:0}
+.stats .num{font-family:var(--disp);font-weight:800;font-size:2rem;color:var(--teal-2);line-height:1}
+.stats .lbl{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--txt-2);margin-top:8px;font-weight:600}
+@media (max-width:720px){.stats .grid{grid-template-columns:repeat(2,1fr)}.stats .item:nth-child(2){border-right:0}.stats .item:nth-child(1),.stats .item:nth-child(2){border-bottom:1px solid var(--line)}}
+
+.sec{padding:104px 0}
+.sec-head{max-width:640px;margin-bottom:50px}
+.sec-head h2{font-family:var(--disp);font-weight:800;color:#fff;font-size:clamp(2rem,5vw,3.2rem);line-height:1.05;margin-top:12px}
+.sec-head h2 b{color:var(--teal-2)}
+.sec-head p{margin-top:14px;color:var(--txt-2);font-size:1.02rem}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about .ph{position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line)}
+.about .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.about .ph:hover img{transform:scale(1.05)}
+.about h2{font-family:var(--disp);font-weight:800;color:#fff;font-size:clamp(1.8rem,4.4vw,2.8rem);line-height:1.1;margin-top:12px}
+.about h2 b{color:var(--teal-2)}
+.about p{margin-top:16px;color:var(--txt-2)}
+.about ul{margin-top:18px;list-style:none;display:flex;flex-direction:column;gap:12px}
+.about li{display:flex;gap:11px;align-items:flex-start;color:#efeaf6;font-weight:600}
+.about li svg{width:22px;height:22px;flex-shrink:0;margin-top:1px}
+@media (max-width:820px){.about{grid-template-columns:1fr;gap:32px}}
+
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc{background:linear-gradient(180deg,var(--panel),var(--bg-2));border:1px solid var(--line);border-radius:18px;padding:28px 24px;transition:transform .4s,border-color .4s,box-shadow .4s}
+.svc:hover{transform:translateY(-6px);border-color:var(--teal);box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.svc .ic{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:var(--teal-soft);margin-bottom:18px}
+.svc .ic svg{width:26px;height:26px;stroke:var(--teal-2);fill:none;stroke-width:1.7}
+.svc h3{font-family:var(--disp);font-weight:700;color:#fff;font-size:1.3rem}
+.svc p{margin-top:8px;color:var(--txt-2);font-size:.94rem}
+.svc-cta{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-family:var(--disp);font-size:.82rem;color:var(--teal-2);font-weight:700;transition:gap .3s}
+.svc-cta:hover{gap:12px}
+.svc-cta svg{width:15px;height:15px;fill:currentColor}
+@media (max-width:820px){.services{grid-template-columns:1fr}}
+
+.gallery-sec{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.carousel{position:relative}
+.car-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 2px 18px;scrollbar-width:none}
+.car-track::-webkit-scrollbar{display:none}
+.car-track .slide{flex:0 0 auto;width:min(82vw,330px);aspect-ratio:4/5;border-radius:16px;overflow:hidden;border:1px solid var(--line);scroll-snap-align:center}
+.car-track .slide img{width:100%;height:100%;object-fit:cover;transition:transform 1s ease}
+.car-track .slide:hover img{transform:scale(1.06)}
+.car-nav{display:flex;gap:12px;justify-content:flex-end;margin-top:6px}
+.car-btn{width:48px;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--teal-2);display:flex;align-items:center;justify-content:center;cursor:pointer;transition:border-color .3s,background .3s,transform .3s}
+.car-btn:hover{border-color:var(--teal);background:var(--teal-soft);transform:translateY(-2px)}
+.car-btn svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8}
+
+.ig-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:38px}
+.ig-link{display:inline-flex;align-items:center;gap:9px;color:#fff;font-family:var(--disp);font-size:.88rem;font-weight:700;padding:13px 22px;border-radius:12px;background:linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5);box-shadow:0 8px 24px rgba(214,41,118,.32);transition:transform .3s,box-shadow .3s}
+.ig-link:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(214,41,118,.45)}
+.ig-link svg{width:18px;height:18px;fill:#fff}
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.reel{position:relative;aspect-ratio:9/16;border-radius:16px;overflow:hidden;border:1px solid var(--line);display:block}
+.reel img{width:100%;height:100%;object-fit:cover;transition:transform 1s ease}
+.reel:hover img{transform:scale(1.06)}
+.reel::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 60%,rgba(0,0,0,.6))}
+.reel .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:3;width:52px;height:52px;border-radius:50%;background:rgba(21,16,31,.5);backdrop-filter:blur(4px);border:1.5px solid rgba(255,255,255,.7);display:flex;align-items:center;justify-content:center;transition:transform .3s,background .3s}
+.reel:hover .play{transform:translate(-50%,-50%) scale(1.12);background:var(--teal)}
+.reel .play svg{width:19px;height:19px;fill:#fff;margin-left:3px}
+.reel:hover .play svg{fill:#15101f}
+@media (max-width:820px){.reels{grid-template-columns:repeat(2,1fr)}}
+
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.rev{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:28px 26px}
+.rev .stars{color:var(--teal-2);letter-spacing:3px}
+.rev p{font-size:1.08rem;color:#efeaf6;line-height:1.5;margin:14px 0 16px}
+.rev .who b{font-family:var(--disp);color:#fff;font-weight:700}
+.rev .who span{font-size:.78rem;color:var(--txt-2);margin-left:8px}
+.rev-cta{display:flex;flex-direction:column;align-items:center;gap:14px;margin-top:40px;text-align:center}
+.rev-cta .g-rating{color:var(--txt-2);font-size:.9rem}.rev-cta .g-rating b{color:#fff}
+.g-review{display:inline-flex;align-items:center;gap:11px;background:#fff;color:#3c4043;font-weight:700;font-size:.86rem;padding:13px 24px;border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .3s}
+.g-review:hover{transform:translateY(-2px)}
+.g-review svg{width:20px;height:20px}
+@media (max-width:720px){.reviews{grid-template-columns:1fr}}
+
+.book{background:linear-gradient(180deg,var(--bg),var(--bg-2));border-top:1px solid var(--line)}
+.book .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:start}
+.book h2{font-family:var(--disp);font-weight:800;color:#fff;font-size:clamp(2rem,5vw,3.2rem);line-height:1.05}
+.book h2 b{color:var(--teal-2)}
+.book p{margin-top:14px;color:var(--txt-2)}
+.units{margin-top:26px;display:grid;gap:14px}
+.unit{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px 18px}
+.unit h4{font-family:var(--disp);font-weight:700;color:#fff;font-size:1.05rem;display:flex;align-items:center;gap:8px}
+.unit h4 .pin{width:18px;height:18px;border-radius:5px;display:inline-block}
+.unit .ad{color:var(--txt-2);font-size:.92rem;margin:6px 0 12px}
+.unit .acts{display:flex;gap:10px;flex-wrap:wrap}
+.unit .acts a{font-family:var(--disp);font-weight:600;font-size:.82rem;padding:9px 14px;border-radius:10px;border:1px solid var(--line);color:#efeaf6;transition:border-color .3s,background .3s}
+.unit .acts a:hover{border-color:var(--teal);background:var(--teal-soft)}
+.map-embed{margin-top:18px;border-radius:16px;overflow:hidden;border:1px solid var(--line);height:240px}
+.map-embed iframe{width:100%;height:100%;border:0;display:block}
+.book .card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:32px 28px;text-align:center;position:sticky;top:90px}
+.book .card .ring{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;overflow:hidden;border:3px solid var(--teal);background:#5e3f93}
+.book .card .ring img{width:100%;height:100%;object-fit:cover}
+.book .card h3{font-family:var(--disp);color:#fff;font-weight:800;font-size:1.4rem}
+.book .card .role{font-size:.78rem;color:var(--teal-2);margin-top:4px;font-weight:600}
+.book .card .btn{margin-top:18px;width:100%;justify-content:center}
+.book .card .socials{display:flex;gap:10px;justify-content:center;margin-top:14px}
+.book .card .socials a{width:42px;height:42px;border-radius:11px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;transition:border-color .3s,background .3s}
+.book .card .socials a:hover{border-color:var(--teal);background:var(--teal-soft)}
+.book .card .socials svg{width:19px;height:19px;fill:var(--purple-2)}
+@media (max-width:820px){.book .grid{grid-template-columns:1fr;gap:32px}.book .card{position:static}}
+
+.foot{border-top:1px solid var(--line);background:var(--bg);padding:38px 0;text-align:center}
+.foot .fb{font-family:var(--disp);font-weight:800;font-size:1.4rem;color:#fff}
+.foot .fb b{color:var(--teal-2)}
+.foot .fl{margin-top:8px;font-size:.78rem;color:var(--txt-2)}
+.foot .made{margin-top:16px;font-size:.74rem;color:var(--txt-2)}
+.foot .made a{color:#e6bd4f;font-weight:700}
+
+.float-wa{position:fixed;right:20px;bottom:20px;z-index:90;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(37,211,102,.4);transition:transform .3s}
+.float-wa:hover{transform:scale(1.08)}
+.float-wa svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="brand">Amis<b>Vet</b></div>
+  <div class="menu">
+    <a href="#sobre">A clínica</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#local">Unidades</a>
+    <a class="cta" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20preciso%20de%20atendimento%20de%20emerg%C3%AAncia%20para%20o%20meu%20pet." target="_blank" rel="noopener"><span class="dot"></span>Emergência</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="bg"><img src="img/hero.jpg" alt="Tutora com seu pet na AmisVet"></div>
+  <div class="inner">
+    <div class="tag24 reveal"><span class="dot"></span>Aberto 24 horas, todos os dias</div>
+    <h1 class="reveal d1">A gente nunca fecha<br>pro <b>seu pet</b></h1>
+    <p class="sub reveal d2">Cl&iacute;nica veterin&aacute;ria 24 horas em Uberaba. Emerg&ecirc;ncia, consultas, exames de imagem na pr&oacute;pria cl&iacute;nica, interna&ccedil;&atilde;o e cirurgia. Com amor, cuidado e confian&ccedil;a.</p>
+    <div class="actions reveal d3">
+      <a class="btn btn-pink" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20preciso%20de%20atendimento%20de%20emerg%C3%AAncia%20para%20o%20meu%20pet." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2z"/></svg>
+        É uma emergência
+      </a>
+      <a class="btn btn-ghost" href="#servicos">Nossos serviços</a>
+    </div>
+  </div>
+  <div class="scroll-cue reveal d4">Role<span></span></div>
+</header>
+
+<section class="stats">
+  <div class="grid">
+    <div class="item reveal"><div class="num">24h</div><div class="lbl">Todos os dias</div></div>
+    <div class="item reveal d1"><div class="num">8 anos</div><div class="lbl">Cuidando de pets</div></div>
+    <div class="item reveal d2"><div class="num">4,6 &#9733;</div><div class="lbl">340 no Google</div></div>
+    <div class="item reveal d3"><div class="num">2</div><div class="lbl">Unidades</div></div>
+  </div>
+</section>
+
+<section class="sec" id="sobre">
+  <div class="wrap about">
+    <div class="ph reveal"><img src="img/sobre.jpg" alt="Equipe AmisVet"></div>
+    <div>
+      <div class="eyebrow reveal">A clínica</div>
+      <h2 class="reveal d1">Estrutura completa, <b>do exame ao carinho</b></h2>
+      <p class="reveal d2">Uma hist&oacute;ria de 8 anos constru&iacute;da com amor, cuidado e confian&ccedil;a. Na AmisVet seu pet encontra diagn&oacute;stico r&aacute;pido e estrutura completa, com exames de imagem na pr&oacute;pria cl&iacute;nica, em <b>2 unidades</b> de Uberaba.</p>
+      <ul class="reveal d2">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#3fc6b6" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Atendimento de emergência 24 horas</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#3fc6b6" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Laboratório próprio e exames de imagem (Raio-X e ultrassom)</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#3fc6b6" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Internação monitorada, cirurgias e vacinas</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="#3fc6b6" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg> Equipe atenciosa, da recepção aos médicos</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="servicos" style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">O que fazemos</div><h2>Tudo pro seu pet <b>num só lugar</b></h2><p>Cuidado completo, do plantão à prevenção.</p></div>
+    <div class="services">
+      <div class="svc reveal d1">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/><path d="M12 8v5M9.5 10.5h5"/></svg></div>
+        <h3>Emergência 24h</h3>
+        <p>Plantão todos os dias. Seu pet atendido na hora que precisar.</p>
+        <a class="svc-cta" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20preciso%20de%20uma%20emerg%C3%AAncia." target="_blank" rel="noopener">Falar agora <svg viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4H3v-6h11z"/></svg></a>
+      </div>
+      <div class="svc reveal d2">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M5 3v6a4 4 0 0 0 8 0V3M9 13v3a5 5 0 0 0 10 0v-2"/><circle cx="19" cy="11" r="2"/></svg></div>
+        <h3>Consultas</h3>
+        <p>Check-up, clínica geral e acompanhamento com carinho.</p>
+        <a class="svc-cta" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener">Agendar <svg viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4H3v-6h11z"/></svg></a>
+      </div>
+      <div class="svc reveal d3">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h2M14 8h2M8 12h2M14 12h2M8 16h8"/></svg></div>
+        <h3>Exames de imagem</h3>
+        <p>Raio-X e ultrassom com precisão, na própria clínica.</p>
+        <a class="svc-cta" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20quero%20marcar%20um%20exame%20de%20imagem." target="_blank" rel="noopener">Marcar exame <svg viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4H3v-6h11z"/></svg></a>
+      </div>
+      <div class="svc reveal d1">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 18v-6a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3v6M3 18h18M3 14h12M19 12h2v6"/></svg></div>
+        <h3>Internação</h3>
+        <p>Internação monitorada para a recuperação do seu melhor amigo.</p>
+        <a class="svc-cta" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20quero%20informa%C3%A7%C3%B5es%20sobre%20interna%C3%A7%C3%A3o." target="_blank" rel="noopener">Saber mais <svg viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4H3v-6h11z"/></svg></a>
+      </div>
+      <div class="svc reveal d2">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M14 4l6 6M16 6l-9 9-3 5 5-3 9-9M9 13l2 2"/></svg></div>
+        <h3>Cirurgias</h3>
+        <p>Centro cirúrgico equipado e equipe especializada.</p>
+        <a class="svc-cta" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20quero%20informa%C3%A7%C3%B5es%20sobre%20cirurgia." target="_blank" rel="noopener">Saber mais <svg viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4H3v-6h11z"/></svg></a>
+      </div>
+      <div class="svc reveal d3">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 20l5-5M8 16l8-8 4 4-8 8zM14 6l4 4M13 7l-3-3-2 2 3 3"/></svg></div>
+        <h3>Vacinas</h3>
+        <p>Calendário de vacinação em dia, a proteção que seu pet merece.</p>
+        <a class="svc-cta" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20quero%20vacinar%20meu%20pet." target="_blank" rel="noopener">Vacinar <svg viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4H3v-6h11z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec gallery-sec" id="galeria">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Nosso dia a dia</div><h2>Pets felizes, <b>famílias tranquilas</b></h2><p>Um pouquinho de quem a gente cuida com tanto amor.</p></div>
+    <div class="carousel reveal">
+      <div class="car-track" id="carTrack">
+        <div class="slide"><img src="img/foto-1.jpg" alt="Pet atendido" loading="lazy"></div>
+        <div class="slide"><img src="img/foto-2.jpg" alt="Equipe veterinária" loading="lazy"></div>
+        <div class="slide"><img src="img/foto-3.jpg" alt="Tutora com pet" loading="lazy"></div>
+        <div class="slide"><img src="img/foto-4.jpg" alt="Família com pet" loading="lazy"></div>
+        <div class="slide"><img src="img/foto-5.jpg" alt="Equipe AmisVet" loading="lazy"></div>
+        <div class="slide"><img src="img/foto-6.jpg" alt="Pet feliz" loading="lazy"></div>
+        <div class="slide"><img src="img/foto-7.jpg" alt="Pet em atendimento" loading="lazy"></div>
+        <div class="slide"><img src="img/foto-8.jpg" alt="Evento CãoMinhada" loading="lazy"></div>
+      </div>
+      <div class="car-nav">
+        <button class="car-btn" id="carPrev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="car-btn" id="carNext" aria-label="Próximo"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="instagram">
+  <div class="wrap">
+    <div class="ig-head">
+      <div class="sec-head reveal" style="margin-bottom:0"><div class="eyebrow">@amisvetuberaba</div><h2>Siga a gente no <b>Instagram</b></h2><p>Dicas de cuidado, bastidores e muito pet fofo.</p></div>
+      <a class="ig-link reveal d1" href="https://instagram.com/amisvetuberaba" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zm6.3-8.2a1.15 1.15 0 1 0 0 .01z"/></svg>
+        Seguir no Instagram
+      </a>
+    </div>
+    <div class="reels">
+      <a class="reel reveal d1" href="https://instagram.com/amisvetuberaba" target="_blank" rel="noopener"><img src="img/reel-1.jpg" alt="Vídeo AmisVet"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></a>
+      <a class="reel reveal d2" href="https://instagram.com/amisvetuberaba" target="_blank" rel="noopener"><img src="img/reel-2.jpg" alt="Vídeo AmisVet"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></a>
+      <a class="reel reveal d3" href="https://instagram.com/amisvetuberaba" target="_blank" rel="noopener"><img src="img/reel-3.jpg" alt="Vídeo AmisVet"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></a>
+      <a class="reel reveal d4" href="https://instagram.com/amisvetuberaba" target="_blank" rel="noopener"><img src="img/reel-4.jpg" alt="Vídeo AmisVet"><span class="play"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="depoimentos" style="background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head reveal"><div class="eyebrow">Tutores que confiam</div><h2>Nota <b>4,6</b> no Google</h2></div>
+    <div class="reviews">
+      <div class="rev reveal d1"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Foi maravilhosa minha experiência, em especial com a Dra. Caroline: dócil, paciente e receptiva. Dia seguinte da consulta minha pet já estava 90% melhor!</p><div class="who"><b>Isadora Junqueira</b><span>Google</span></div></div>
+      <div class="rev reveal d2"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Minha pet foi muito bem atendida! Fiquei muito feliz com todo o carinho e o cuidado desde quando chegamos até a alta. Muito obrigada por tudo!</p><div class="who"><b>Camila Zurzolo</b><span>Google</span></div></div>
+    </div>
+    <div class="rev-cta reveal">
+      <div class="g-rating"><span style="color:var(--teal-2);letter-spacing:2px">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b>4,6</b> &middot; 340 avaliações no Google</div>
+      <a class="g-review" href="https://www.google.com/maps/search/?api=1&query=AmisVet+Cl%C3%ADnica+Veterin%C3%A1ria+Uberaba+MG" target="_blank" rel="noopener">
+        <svg viewBox="0 0 48 48"><path fill="#4285F4" d="M45.1 24.5c0-1.6-.1-3.1-.4-4.5H24v8.5h11.8c-.5 2.7-2 5-4.4 6.6v5.5h7.1c4.1-3.8 6.6-9.4 6.6-16.1z"/><path fill="#34A853" d="M24 46c6 0 11-2 14.6-5.4l-7.1-5.5c-2 1.3-4.5 2.1-7.5 2.1-5.8 0-10.7-3.9-12.4-9.2H4.3v5.7C7.9 41.1 15.4 46 24 46z"/><path fill="#FBBC05" d="M11.6 28c-.4-1.3-.7-2.6-.7-4s.3-2.7.7-4v-5.7H4.3C2.8 17.3 2 20.5 2 24s.8 6.7 2.3 9.7L11.6 28z"/><path fill="#EA4335" d="M24 10.8c3.3 0 6.2 1.1 8.5 3.3l6.3-6.3C35 4.1 30 2 24 2 15.4 2 7.9 6.9 4.3 14.3l7.3 5.7c1.7-5.3 6.6-9.2 12.4-9.2z"/></svg>
+        Avalie você também no Google
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sec book" id="local">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="eyebrow reveal">Onde estamos</div>
+        <h2 class="reveal d1">Duas unidades <b>em Uberaba</b></h2>
+        <p class="reveal d2">Pertinho de você, com plantão 24 horas. Venha conhecer ou chame no WhatsApp.</p>
+        <div class="units reveal d2">
+          <div class="unit">
+            <h4><span class="pin" style="background:var(--teal)"></span>Unidade 1 · Boa Vista</h4>
+            <div class="ad">R. Gabriel Junqueira, 97 &middot; (34) 3332-1715 / 3322-7402</div>
+            <div class="acts">
+              <a href="https://www.google.com/maps/search/?api=1&query=AmisVet+R+Gabriel+Junqueira+97+Boa+Vista+Uberaba+MG" target="_blank" rel="noopener">Ver no mapa</a>
+              <a href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20(Unidade%201)%20e%20quero%20atendimento." target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+          <div class="unit">
+            <h4><span class="pin" style="background:var(--purple)"></span>Unidade 2 · Pq das Américas</h4>
+            <div class="ad">Av. Edilson Lamartine Mendes, 899 &middot; (34) 3331-1715</div>
+            <div class="acts">
+              <a href="https://www.google.com/maps/search/?api=1&query=AmisVet+Av+Edilson+Lamartine+Mendes+899+Parque+das+Americas+Uberaba+MG" target="_blank" rel="noopener">Ver no mapa</a>
+              <a href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20(Unidade%202)%20e%20quero%20atendimento." target="_blank" rel="noopener">WhatsApp</a>
+            </div>
+          </div>
+        </div>
+        <div class="map-embed reveal d3">
+          <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa AmisVet Uberaba"
+            src="https://www.google.com/maps?q=R.%20Gabriel%20Junqueira%2C%2097%20-%20Conj.%20Boa%20Vista%2C%20Uberaba%20-%20MG&output=embed"></iframe>
+        </div>
+      </div>
+      <div class="card reveal d2">
+        <div class="ring"><img src="img/perfil.jpg" alt="AmisVet"></div>
+        <h3>AmisVet</h3>
+        <div class="role">Clínica Veterinária 24h</div>
+        <a class="btn btn-wa" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20preciso%20de%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2z"/></svg>
+          Chamar no WhatsApp
+        </a>
+        <div class="socials">
+          <a href="https://instagram.com/amisvetuberaba" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zm6.3-8.2a1.15 1.15 0 1 0 0 .01z"/></svg></a>
+          <a href="https://www.youtube.com/@amisvet" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23 12s0-3.3-.4-4.8c-.2-.9-.9-1.5-1.7-1.7C19.3 5 12 5 12 5s-7.3 0-8.9.5c-.8.2-1.5.8-1.7 1.7C1 8.7 1 12 1 12s0 3.3.4 4.8c.2.9.9 1.5 1.7 1.7C4.7 19 12 19 12 19s7.3 0 8.9-.5c.8-.2 1.5-.8 1.7-1.7.4-1.5.4-4.8.4-4.8zM9.8 15.3V8.7l5.7 3.3z"/></svg></a>
+          <a href="https://www.tiktok.com/@amisvet" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.5 3c.3 2.2 1.6 3.8 3.7 4v2.4c-1.3.1-2.5-.3-3.7-1v6.2c0 3.4-2.6 5.7-5.7 5.4-2.7-.2-4.7-2.5-4.6-5.2.1-2.6 2.2-4.7 4.8-4.7.3 0 .5 0 .8.1v2.5c-.3-.1-.5-.1-.8-.1-1.2 0-2.2 1-2.2 2.2 0 1.2 1 2.2 2.2 2.2 1.3 0 2.3-1 2.3-2.4V3h2.4z"/></svg></a>
+          <a href="https://www.facebook.com/amisvetuberaba/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="fb">Amis<b>Vet</b></div>
+    <div class="fl">Clínica Veterinária 24 horas &middot; Uberaba-MG &middot; 2 unidades</div>
+    <div class="made">Desenvolvido por <a href="https://zebubit.com.br" target="_blank" rel="noopener">Zebubit Assessoria</a></div>
+  </div>
+</footer>
+
+<a class="float-wa" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20seu%20site%20e%20preciso%20de%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+const nav=document.getElementById('nav');
+addEventListener('scroll',()=>{nav.classList.toggle('scrolled',scrollY>40)},{passive:true});
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const hero=document.querySelector('.hero .bg img');
+if(hero&&!matchMedia('(prefers-reduced-motion:reduce)').matches){addEventListener('scroll',()=>{const y=scrollY;if(y<innerHeight)hero.style.transform='translateY('+(y*.12)+'px) scale(1.03)'},{passive:true})}
+const track=document.getElementById('carTrack');
+if(track){const step=()=>Math.min(track.clientWidth*.8,350);
+  document.getElementById('carPrev').onclick=()=>track.scrollBy({left:-step(),behavior:'smooth'});
+  document.getElementById('carNext').onclick=()=>track.scrollBy({left:step(),behavior:'smooth'});}
+</script>
+</body>
+</html>
