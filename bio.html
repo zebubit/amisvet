@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AmisVet | Clínica Veterinária 24h · Uberaba-MG</title>
+<meta name="description" content="AmisVet, clínica veterinária 24 horas em Uberaba-MG. Emergência, consultas, exames de imagem e internação. 2 unidades.">
+<meta name="theme-color" content="#15101f">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="AmisVet | Clínica Veterinária 24h">
+<meta property="og:description" content="Clínica veterinária 24 horas em Uberaba-MG. A gente nunca fecha pro seu pet.">
+<meta property="og:image" content="img/perfil.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#15101f; --bg-2:#1d162c; --panel:#241b36; --panel-2:#2c2142;
+  --purple:#8a63c9; --purple-2:#a884e0; --purple-d:#5e3f93;
+  --teal:#3fc6b6; --teal-2:#5fe0d0; --teal-d:#2f9c90; --teal-soft:rgba(63,198,182,.14);
+  --txt:#efeaf6; --txt-2:#a99fbd; --line:rgba(168,132,224,.2);
+  --disp:'Baloo 2',system-ui,sans-serif; --sans:'Nunito',system-ui,sans-serif; --r:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:hidden}
+body{font-family:var(--sans);font-weight:400;color:var(--txt);line-height:1.5;overflow-x:hidden;width:100%;max-width:100%;
+  background:radial-gradient(circle at 50% 0%,#2a1f40 0%,var(--bg) 58%);min-height:100vh;
+  -webkit-font-smoothing:antialiased;padding:0 0 44px}
+a{text-decoration:none;color:inherit}
+img{display:block;max-width:100%}
+.wrap{width:100%;max-width:480px;margin:0 auto;padding:0 22px}
+
+/* perfil */
+.profile{text-align:center;padding:44px 0 20px}
+.avatar{width:150px;height:150px;border-radius:50%;object-fit:cover;margin:0 auto 16px;background:#5e3f93;
+  border:3px solid var(--teal);box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 0 6px var(--teal-soft)}
+.profile h1{font-family:var(--disp);font-weight:800;font-size:2.1rem;color:#fff;letter-spacing:.01em}
+.profile h1 b{color:var(--teal-2)}
+.profile .handle{font-size:.85rem;color:var(--purple-2);margin-top:2px;letter-spacing:.03em;font-weight:600}
+.profile .slogan{font-size:.92rem;color:rgba(239,234,246,.9);margin:11px auto 0;max-width:320px;font-weight:400}
+.badges{display:flex;gap:8px;justify-content:center;margin-top:13px;flex-wrap:wrap}
+.badge{font-size:.74rem;color:rgba(239,234,246,.85);border:1px solid var(--line);padding:5px 13px;border-radius:999px;font-weight:600}
+.badge b{color:var(--teal-2)}
+.badge.live{border-color:rgba(63,198,182,.5);background:var(--teal-soft)}
+.badge.live .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#34d399;margin-right:5px;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* hero emergencia */
+.hero{background:linear-gradient(135deg,var(--purple-d),var(--bg-2));border:1px solid var(--line);border-radius:20px;
+  overflow:hidden;margin:10px 0 18px;box-shadow:0 16px 44px rgba(0,0,0,.4);position:relative;
+  opacity:0;transform:translateY(14px);animation:rise .6s ease .05s forwards}
+.hero .strip{display:flex;gap:8px;overflow-x:auto;padding:14px 14px 4px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.hero .strip::-webkit-scrollbar{display:none}
+.hero .strip img,.hero .strip .ph{width:96px;height:118px;flex-shrink:0;object-fit:cover;border-radius:12px;scroll-snap-align:start;border:1px solid var(--line)}
+.hero .strip .ph{display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.05);color:var(--purple-2);font-size:1.6rem}
+.hero .body{padding:8px 18px 18px;text-align:center}
+.hero .tag{display:inline-flex;align-items:center;gap:7px;font-family:var(--disp);font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;
+  background:#e0467a;padding:5px 13px;border-radius:999px}
+.hero .tag .dot{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.4s infinite}
+.hero h2{font-family:var(--disp);font-weight:800;font-size:1.55rem;color:#fff;margin:10px 0 4px}
+.hero p{font-size:.88rem;color:rgba(239,234,246,.82);margin-bottom:14px}
+.btn-wa{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;padding:15px;border-radius:14px;
+  background:#25D366;color:#08130b;font-weight:700;font-size:.98rem;box-shadow:0 8px 22px rgba(37,211,102,.3);transition:transform .25s}
+.btn-wa:hover{transform:translateY(-2px)}
+.btn-wa svg{width:20px;height:20px;fill:#08130b}
+
+/* links */
+.links{display:flex;flex-direction:column;gap:12px}
+.card{display:flex;align-items:center;gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:var(--r);
+  padding:14px 16px;box-shadow:0 8px 22px rgba(0,0,0,.3);transition:transform .22s,border-color .22s,box-shadow .22s;
+  opacity:0;transform:translateY(14px);animation:rise .6s ease forwards}
+.card:hover{transform:translateY(-3px);border-color:var(--teal);box-shadow:0 16px 32px rgba(0,0,0,.42)}
+.card .ic{width:36px;height:36px;flex-shrink:0;border-radius:11px;display:flex;align-items:center;justify-content:center;background:var(--teal-soft)}
+.card .ic svg{width:20px;height:20px}
+.card .txt{flex:1;min-width:0}
+.card .title{font-family:var(--disp);font-weight:600;font-size:.98rem;color:#fff}
+.card .sub{font-size:.76rem;color:var(--txt-2);margin-top:0;font-weight:400}
+.card .chev{color:var(--purple-2);font-size:1.15rem}
+.card:nth-child(1){animation-delay:.1s}.card:nth-child(2){animation-delay:.15s}.card:nth-child(3){animation-delay:.2s}
+.card:nth-child(4){animation-delay:.25s}.card:nth-child(5){animation-delay:.3s}.card:nth-child(6){animation-delay:.35s}.card:nth-child(7){animation-delay:.4s}
+@keyframes rise{to{opacity:1;transform:none}}
+.card.ig{background:linear-gradient(45deg,#feda75,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5);border:0}
+.card.ig .ic{background:rgba(255,255,255,.22)}.card.ig .ic svg{fill:#fff}
+.card.ig .title{color:#fff}.card.ig .sub{color:rgba(255,255,255,.85)}.card.ig .chev{color:#fff}
+
+/* CTA zebubit */
+.cta-titulo{text-align:center;margin:28px 0 12px;font-size:.84rem;color:rgba(239,234,246,.85);font-weight:600}
+.bio-cta{display:flex;align-items:center;gap:13px;width:100%;padding:13px 15px;border-radius:14px;
+  background:linear-gradient(135deg,var(--teal-soft),rgba(20,16,31,.4));border:1px dashed rgba(255,255,255,.4);color:#fff;transition:transform .22s,border-color .22s}
+.bio-cta+.bio-cta{margin-top:10px}
+.bio-cta:hover{transform:translateY(-2px);border-color:#fff}
+.bio-cta__icon{font-size:1.3rem}
+.bio-cta__title{font-family:var(--disp);font-weight:600;font-size:1.04rem;line-height:1.2}
+.gratis-pisca{display:inline-block;color:#fff;font-weight:700;font-size:.76rem;letter-spacing:.04em;margin-left:6px;animation:pisca 1s steps(1) infinite}
+@keyframes pisca{0%,49%{opacity:1}50%,100%{opacity:.12}}
+.bio-cta__sub{font-size:.74rem;opacity:.85;font-weight:400}
+
+.foot{text-align:center;margin-top:28px;font-size:.78rem;color:rgba(239,234,246,.7);line-height:1.7;font-weight:400}
+.foot a{font-weight:700}.foot .z{color:#e6bd4f}.foot .b{color:#C8FF00}
+@media (max-width:400px){.wrap{padding:0 16px}.profile{padding:34px 0 16px}.avatar{width:132px;height:132px}.profile h1{font-size:1.85rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="profile">
+    <img class="avatar" src="img/perfil.jpg" alt="AmisVet">
+    <h1>Amis<b>Vet</b></h1>
+    <div class="handle">@amisvetuberaba</div>
+    <div class="slogan">Cl&iacute;nica veterin&aacute;ria <b style="color:var(--teal-2)">24 horas</b> em Uberaba-MG. A gente nunca fecha pro seu pet. &#128156;</div>
+    <div class="badges">
+      <span class="badge live"><span class="dot"></span>Aberto agora</span>
+      <span class="badge"><b>&#9733; 4,6</b> &middot; 340 no Google</span>
+      <span class="badge"><b>2</b> unidades</span>
+    </div>
+  </div>
+
+  <!-- HERO EMERGÊNCIA -->
+  <div class="hero">
+    <div class="strip">
+      <img src="img/pet-1.jpg" alt="Pet atendido" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;ph&quot;&gt;&#128054;&lt;/div&gt;'">
+      <img src="img/pet-2.jpg" alt="Pet atendido" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;ph&quot;&gt;&#128049;&lt;/div&gt;'">
+      <img src="img/pet-3.jpg" alt="Estrutura da clínica" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;ph&quot;&gt;&#127973;&lt;/div&gt;'">
+      <img src="img/pet-4.jpg" alt="Equipe AmisVet" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;ph&quot;&gt;&#128137;&lt;/div&gt;'">
+      <img src="img/pet-5.jpg" alt="Pet atendido" loading="lazy" onerror="this.outerHTML='&lt;div class=&quot;ph&quot;&gt;&#128062;&lt;/div&gt;'">
+    </div>
+    <div class="body">
+      <span class="tag"><span class="dot"></span>Emergência 24h</span>
+      <h2>Seu pet precisa agora?</h2>
+      <p>A AmisVet atende <b style="color:var(--teal-2)">24 horas, todos os dias</b>. Fale com a gente na hora.</p>
+      <a class="btn-wa" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20bio%20e%20preciso%20de%20atendimento%20para%20o%20meu%20pet." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.5A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4z"/></svg>
+        Falar agora no WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <!-- LINKS -->
+  <div class="links">
+
+    <a class="card" href="https://wa.me/553433321715?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20bio%20e%20quero%20agendar%20uma%20consulta." target="_blank" rel="noopener" style="border-left:4px solid #25D366">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="#25D366"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 15H5V9h14z"/></svg></span>
+      <div class="txt"><div class="title">Agendar consulta</div><div class="sub">Marque o horário do seu pet</div></div>
+      <span class="chev">&rsaquo;</span>
+    </a>
+
+    <a class="card" href="https://zebubit.github.io/amisvet/" target="_blank" rel="noopener" style="border-left:4px solid var(--teal)">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#3fc6b6" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15 0 18M12 3c-2.5 2.5-2.5 15 0 18"/></svg></span>
+      <div class="txt"><div class="title">Site oficial</div><div class="sub">Serviços, exames, unidades e mais</div></div>
+      <span class="chev">&rsaquo;</span>
+    </a>
+
+    <a class="card ig" href="https://instagram.com/amisvetuberaba" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.1.4.3 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.1-1 .3-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.1-.4-.3-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.1 1-.3 2.2-.4C8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2zm6.3-8.2a1.15 1.15 0 1 0 0 .01z"/></svg></span>
+      <div class="txt"><div class="title">Instagram</div><div class="sub">@amisvetuberaba &middot; 6,7 mil</div></div>
+      <span class="chev">&rsaquo;</span>
+    </a>
+
+    <a class="card" href="https://www.youtube.com/@amisvet" target="_blank" rel="noopener" style="border-left:4px solid #FF0000">
+      <span class="ic" style="background:rgba(255,0,0,.12)"><svg viewBox="0 0 24 24" fill="#FF0000"><path d="M23 12s0-3.3-.4-4.8c-.2-.9-.9-1.5-1.7-1.7C19.3 5 12 5 12 5s-7.3 0-8.9.5c-.8.2-1.5.8-1.7 1.7C1 8.7 1 12 1 12s0 3.3.4 4.8c.2.9.9 1.5 1.7 1.7C4.7 19 12 19 12 19s7.3 0 8.9-.5c.8-.2 1.5-.8 1.7-1.7.4-1.5.4-4.8.4-4.8zM9.8 15.3V8.7l5.7 3.3z"/></svg></span>
+      <div class="txt"><div class="title">YouTube &middot; AmisVet Cast</div><div class="sub">Nosso podcast e vídeos &middot; @amisvet</div></div>
+      <span class="chev">&rsaquo;</span>
+    </a>
+
+    <a class="card" href="https://www.tiktok.com/@amisvet" target="_blank" rel="noopener" style="border-left:4px solid #fff">
+      <span class="ic" style="background:rgba(255,255,255,.1)"><svg viewBox="0 0 24 24" fill="#fff"><path d="M16.5 3c.3 2.2 1.6 3.8 3.7 4v2.4c-1.3.1-2.5-.3-3.7-1v6.2c0 3.4-2.6 5.7-5.7 5.4-2.7-.2-4.7-2.5-4.6-5.2.1-2.6 2.2-4.7 4.8-4.7.3 0 .5 0 .8.1v2.5c-.3-.1-.5-.1-.8-.1-1.2 0-2.2 1-2.2 2.2 0 1.2 1 2.2 2.2 2.2 1.3 0 2.3-1 2.3-2.4V3h2.4z"/></svg></span>
+      <div class="txt"><div class="title">TikTok</div><div class="sub">@amisvet</div></div>
+      <span class="chev">&rsaquo;</span>
+    </a>
+
+    <a class="card" href="https://www.google.com/maps/search/?api=1&query=AmisVet+R+Gabriel+Junqueira+97+Boa+Vista+Uberaba+MG" target="_blank" rel="noopener" style="border-left:4px solid var(--teal)">
+      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#3fc6b6" stroke-width="1.7"><path d="M12 21s7-6.3 7-11a7 7 0 0 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+      <div class="txt"><div class="title">Unidade 1 &middot; Boa Vista</div><div class="sub">R. Gabriel Junqueira, 97 &middot; (34) 3332-1715</div></div>
+      <span class="chev">&rsaquo;</span>
+    </a>
+
+    <a class="card" href="https://www.google.com/maps/search/?api=1&query=AmisVet+Av+Edilson+Lamartine+Mendes+899+Parque+das+Americas+Uberaba+MG" target="_blank" rel="noopener" style="border-left:4px solid var(--purple)">
+      <span class="ic" style="background:rgba(138,99,201,.16)"><svg viewBox="0 0 24 24" fill="none" stroke="#8a63c9" stroke-width="1.7"><path d="M12 21s7-6.3 7-11a7 7 0 0 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+      <div class="txt"><div class="title">Unidade 2 &middot; Pq das Américas</div><div class="sub">Av. Edilson Lamartine Mendes, 899 &middot; (34) 3331-1715</div></div>
+      <span class="chev">&rsaquo;</span>
+    </a>
+
+    <a class="card" href="https://www.facebook.com/amisvetuberaba/" target="_blank" rel="noopener" style="border-left:4px solid #1877F2">
+      <span class="ic" style="background:rgba(24,119,242,.14)"><svg viewBox="0 0 24 24" fill="#1877F2"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></span>
+      <div class="txt"><div class="title">Facebook</div><div class="sub">Amisvet</div></div>
+      <span class="chev">&rsaquo;</span>
+    </a>
+
+  </div>
+
+  <!-- CTA ZEBUBIT -->
+  <div class="cta-titulo">Quero um link da bio igual a esse</div>
+  <a class="bio-cta" href="https://wa.me/5534993421500?text=Ol%C3%A1!%20Vi%20a%20bio%20da%20AmisVet%20e%20quero%20um%20link%20da%20bio%20premium%20igual%20pra%20mim." target="_blank" rel="noopener">
+    <span class="bio-cta__icon">&#10024;</span>
+    <div>
+      <div class="bio-cta__title">Feito pela <span style="color:#e6bd4f">Zebubit</span> <span class="gratis-pisca">PERSONALIZADA</span></div>
+      <div class="bio-cta__sub">uma bio feita &agrave; m&atilde;o pra voc&ecirc;</div>
+    </div>
+  </a>
+  <a class="bio-cta" href="https://biovenda.app.br/ref/amisvet" target="_blank" rel="noopener">
+    <span class="bio-cta__icon">&#9889;</span>
+    <div>
+      <div class="bio-cta__title">Ou crie a sua no <span style="color:#C8FF00">BioVenda</span> <span class="gratis-pisca">GR&Aacute;TIS</span></div>
+      <div class="bio-cta__sub">seu link da bio em poucos minutos</div>
+    </div>
+  </a>
+
+  <div class="foot">
+    Desenvolvido por <a class="z" href="https://zebubit.com.br" target="_blank" rel="noopener">Zebubit Assessoria</a><br>
+    no <a class="b" href="https://biovenda.app.br" target="_blank" rel="noopener">BioVenda</a>
+  </div>
+
+</div>
+</body>
+</html>
